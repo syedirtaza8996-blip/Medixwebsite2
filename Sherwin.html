@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medix - AI Health Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- n8n Chat CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <p>M<span>edix</span></p>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="departments.html">Departments</a>
+            <a href="contact.html">Contact</a>
+            <a href="Sherwin.html">🤖 Sherwin</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+
+    </header>
+
+
+    <!-- AI ASSISTANT LANDING PAGE -->
+
+    <section class="ai-hero">
+
+        <div class="ai-content">
+
+            <span class="ai-tag">MEDIX SMART HEALTHCARE</span>
+
+            <h1>
+                Your Personal
+                <span>AI Health Assistant</span>
+            </h1>
+
+            <p>
+                Get quick answers to your general health questions
+                with our intelligent AI Health Assistant.
+                Medix is here to make healthcare information
+                easier and more accessible.
+            </p>
+
+            <div class="ai-features">
+
+                <div class="ai-feature">
+                    <span>🤖</span>
+                    <h3>AI Powered Assistance</h3>
+                    <p>Get helpful responses to your health questions.</p>
+                </div>
+
+                <div class="ai-feature">
+                    <span>🩺</span>
+                    <h3>Health Information</h3>
+                    <p>Explore general health and medical information.</p>
+                </div>
+
+                <div class="ai-feature">
+                    <span>📅</span>
+                    <h3>Patient Support</h3>
+                    <p>Get assistance with hospital-related queries.</p>
+                </div>
+
+            </div>
+
+            <button class="ai-start-btn" onclick="openChat()">
+                Start Conversation →
+            </button>
+
+            <p class="ai-note">
+                AI-generated information is not a substitute
+                for professional medical advice.
+            </p>
+
+        </div>
+
+        <div class="ai-image">
+            <div class="ai-circle">
+                <span>🤖</span>
+                <h2>Medix AI</h2>
+                <p>Your Healthcare Companion</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- N8N CHATBOT -->
+
+    <div id="n8n-chat"></div>
+
+    <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+            webhookUrl: 'https://ournewprojects.app.n8n.cloud/webhook/fefd83f5-d557-4387-8b84-1716f4c7b184/chat',
+            target: '#n8n-chat',
+            mode: 'window',
+            showWelcomeScreen: false,
+            initialMessages: [
+                'Hello! 👋',
+                'I am Medix AI Health Assistant. How can I help you today?'
+            ]
+        });
+
+        window.openChat = function () {
+            const chatButton = document.querySelector('#n8n-chat .chat-window-toggle');
+
+            if (chatButton) {
+                chatButton.click();
+            }
+        };
+    </script>
+
+</body>
+</html>

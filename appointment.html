@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medix Hospital - Book Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header class="header">
+        <a href="index.html" class="logo">
+            <p>M<span>edix</span></p>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="About.html">About</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="departments.html">Departments</a>
+            <a href="contact.html">Contact</a>
+             <a href="Sherwin.html">🤖 Sherwin</a>
+             <a href="#">Admin</a>
+            
+        </nav>
+    </header>
+
+    <!-- Appointment Section -->
+    <section class="appointment-section">
+
+        <div class="appointment-heading">
+            <h3>Book Your Appointment</h3>
+            <h1>Make An Appointment</h1>
+            <p>
+                Schedule your appointment with our experienced doctors.
+                We are here to provide you with the best healthcare services.
+            </p>
+        </div>
+
+        <div class="appointment-container">
+
+            <form class="appointment-form" id="appointmentForm">
+
+                <h2>Patient Information</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="patientName"
+                        placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email"
+                        placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone"
+                        placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age"
+                        placeholder="Enter your age" min="1" max="120" required>
+                    </div>
+                </div>
+
+                <h2>Appointment Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Select Department</label>
+                        <select name="department" required>
+                            <option value="">Choose Department</option>
+                            <option>Cardiology</option>
+                            <option>Pediatrics</option>
+                            <option>Dermatology</option>
+                            <option>Gynecology</option>
+                            <option>Orthopedics</option>
+                            <option>Neurology</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Doctor</label>
+                        <select name="doctor" required>
+                            <option value="">Choose Doctor</option>
+                            <option>Dr. Ahmad</option>
+                            <option>Dr. Aqeel</option>
+                            <option>Dr. Billal</option>
+                            <option>Dr. Asghar</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Appointment Date</label>
+                        <input type="date" name="appointmentDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Appointment Time</label>
+                        <select name="appointmentTime" required>
+                            <option value="">Choose Time</option>
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Describe Your Problem</label>
+                    <textarea name="message" rows="5"
+                    placeholder="Write your medical problem here..."></textarea>
+                </div>
+
+                <button type="submit" class="appointment-btn">
+                    Book Appointment
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <script src="js/appointment.js"></script>
+
+</body>
+</html>

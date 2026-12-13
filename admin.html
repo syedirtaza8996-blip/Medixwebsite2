@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medix Hospital - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+    <a href="index.html" class="logo">
+        <p>M<span>edix</span></p>
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="departments.html">Departments</a>
+        <a href="contact.html">Contact</a>
+        <a href="Sherwin.html">🤖 Sherwin</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+
+</header>
+    <!-- Admin Dashboard -->
+    <main class="admin-dashboard">
+
+        <div class="admin-heading">
+            <h1>Hospital Admin Dashboard</h1>
+            <p>Welcome to Medix Hospital Administration Panel</p>
+        </div>
+
+        <!-- Statistics -->
+        <section class="admin-stats">
+
+            <div class="admin-card">
+                <h3>Total Patients</h3>
+                <p id="totalPatients">--</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Total Appointments</h3>
+                <p id="totalAppointments">--</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Total Doctors</h3>
+                <p id="totalDoctors">--</p>
+            </div>
+
+        </section>
+
+        <!-- Patient Records -->
+        <section class="admin-section">
+
+            <h2>Registered Patients</h2>
+
+            <div class="admin-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Age</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="patientsTable">
+                        <tr>
+                            <td colspan="4">Patient records will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Appointment Records -->
+        <section class="admin-section">
+
+            <h2>Recent Appointments</h2>
+
+            <div class="admin-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Doctor</th>
+                            <th>Department</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentsTable">
+                        <tr>
+                            <td colspan="4">Appointment records will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- Doctors Section -->
+<section class="admin-section">
+    <h2>Doctors Information</h2>
+    <div class="admin-table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Doctor ID</th>
+                    <th>Doctor Name</th>
+                    <th>Speciality</th>
+                    <th>Available Days</th>
+                    <th>Available Time</th>
+                    <th>Fee</th>
+                </tr>
+            </thead>
+            <tbody id="doctorsTable">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Medical Information Section -->
+<section class="admin-section">
+    <h2>Medical Information</h2>
+    <div class="admin-table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Topic</th>
+                    <th>Information</th>
+                    <th>Safety Notes</th>
+                </tr>
+            </thead>
+            <tbody id="medicalTable">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Medix Hospital. All Rights Reserved.</p>
+    </footer>
+    <script src="admin.js"></script>
+
+</body>
+</html>
